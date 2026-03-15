@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "lk.coinflow.twa",
+        "sha256_cert_fingerprints": ["A2:8F:1A:62:13:39:12:0C:30:28:53:AE:D3:D7:CD:7C:2F:64:86:75:1F:40:7B:89:3D:73:F8:04:76:81:B0:4A"]
+      }
+    }]
